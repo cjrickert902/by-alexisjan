@@ -130,7 +130,7 @@
     --btn-hover:   #b9c7f1;
     --strip:       #0f0b09;
     --strip-2:     #1d1613;
-    --sprocket:    #4a3c33;
+    --sprocket:    #6a5848;
     --focus:       #b9c7f1;
     --error:       #ff9b8f;
     --notice-edge: #d7b08f;
@@ -163,7 +163,7 @@
   --btn-hover:   #b9c7f1;
   --strip:       #0f0b09;
   --strip-2:     #1d1613;
-  --sprocket:    #4a3c33;
+  --sprocket:    #6a5848;
   --focus:       #b9c7f1;
   --error:       #ff9b8f;
   --notice-edge: #d7b08f;
@@ -210,6 +210,7 @@ figure, blockquote, dl, dd { margin: 0; }
 h1, h2, h3 { margin: 0; font-weight: 400; }
 em { font-style: italic; }
 :focus-visible { outline: 2.5px solid var(--focus); outline-offset: 3px; }
+.ribbon :focus-visible, .filmstrip :focus-visible, .site-footer :focus-visible { outline-color: var(--strip-accent); }
 
 .sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
 .st {
@@ -375,6 +376,9 @@ em { font-style: italic; }
   .hero { min-height: min(90vh, 880px); padding: clamp(56px, 7vw, 104px) 0 80px; display: flex; align-items: center; }
   .hero-photo { position: absolute; top: 0; right: 0; bottom: 0; width: 42vw; margin: 0; }
   .hero-photo img { height: 100%; aspect-ratio: auto; object-position: 50% 28%; }
+  .note-hero { left: 18px; bottom: 7%; }
+}
+@media (min-width: 1200px) {
   .note-hero { left: -78px; bottom: 12%; }
 }
 
@@ -520,7 +524,7 @@ em { font-style: italic; }
   border-radius: 0;
   cursor: pointer;
 }
-.counter-btn:hover { background: var(--paper-deep); }
+.counter-btn:hover { background: var(--ink); color: var(--sheet); }
 .counter-plus { background: var(--btn-bg); color: var(--btn-ink); border-color: var(--btn-bg); width: 80px; }
 .counter-plus:hover { background: var(--btn-hover); border-color: var(--btn-hover); }
 .counter-reset {
@@ -592,14 +596,14 @@ em { font-style: italic; }
     position: relative;
     overflow: visible;
     margin: 0; padding: 0;
-    aspect-ratio: 17 / 19;
+    aspect-ratio: 17 / 20.5;
   }
   .polaroid { position: absolute; transition: transform 0.25s ease; }
   .polaroid:hover { z-index: 6; }
   .p1 { width: 45%; left: 0;   top: 6%;  transform: rotate(-3.5deg); z-index: 2; }
   .p2 { width: 37%; left: 37%; top: 0;   transform: rotate(2.5deg);  z-index: 3; }
   .p3 { width: 31%; left: 68%; top: 16%; transform: rotate(-1.5deg); z-index: 2; }
-  .p4 { width: 35%; left: 33%; top: 56%; transform: rotate(1.8deg);  z-index: 4; }
+  .p4 { width: 35%; left: 33%; top: 62%; transform: rotate(1.8deg);  z-index: 4; }
   .p2::before, .p4::before {
     content: "";
     position: absolute; top: -12px; left: 50%;
