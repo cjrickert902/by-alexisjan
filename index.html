@@ -30,7 +30,7 @@
 
 <link rel="preload" as="image" href="assets/img/avery-front.webp" imagesrcset="assets/img/avery-front-480.webp 480w, assets/img/avery-front.webp 880w" imagesizes="(min-width: 1000px) 440px, (min-width: 720px) 45vw, 86vw" fetchpriority="high">
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/fraunces-latin.woff2" crossorigin>
-<link rel="stylesheet" href="css/site.css?v=20261213a">
+<link rel="stylesheet" href="css/site.css?v=20261214a">
 
 <!-- Sourced facts only (Instagram bio, Linktree, the Ravelry pattern page).
      No street address, town or phone exists, so this is an Organization (an
@@ -263,7 +263,7 @@
       <div class="section-head">
         <p class="kicker">the pattern shelf</p>
         <h2 class="h2" id="patterns-title">more patterns coming</h2>
-        <p class="lead">every new release lands here first, with photos, sizes and a link straight to the shop.</p>
+        <p class="lead">new designs are on the hook right now. follow along while they come together, and be the first to know when they drop.</p>
       </div>
       <ul class="pattern-grid">
         <li class="pattern-card">
@@ -274,26 +274,23 @@
             <span class="pattern-meta">ribbed cami &middot; XS&ndash;5X &middot; $4.50</span>
           </a>
         </li>
-        <!-- PLACEHOLDER cards: swap in real patterns when Alexis sends the list. -->
-        <li class="pattern-card is-placeholder">
-          <div class="pattern-link">
-            <span class="pattern-img pattern-img-empty" aria-hidden="true">
-              <svg viewBox="0 0 64 64"><circle cx="30" cy="31" r="24"/><path d="M15 12c-7 13-7 29 2 42M23 8c-7 15-7 33 2 48M31 7c-6 14-6 31 1 46M34 34c7-3 15-3 20 0M33 43c7-3 14-3 18 0M52 50c4 3 6 6 7 10"/></svg>
-            </span>
-            <span class="pattern-status is-sample">placeholder</span>
-            <span class="pattern-name">next pattern &mdash; coming soon</span>
-            <span class="pattern-meta">name, photos and sizes to come</span>
-          </div>
+        <!-- "In the works" cards: real WIP stills from her own Shorts. Unreleased
+             designs are never named or priced here (see PLACEHOLDERS.md). -->
+        <li class="pattern-card is-wip">
+          <a class="pattern-link" href="https://www.youtube.com/shorts/K4OOFP3ieWQ" rel="noopener">
+            <span class="pattern-img"><img src="assets/img/wip-front-panels.webp" width="480" height="600" loading="lazy" alt="Alexis crocheting at a café table with an iced latte, captioned: starting on the front panels!"></span>
+            <span class="pattern-status is-wip">in the works</span>
+            <span class="pattern-name">next pattern</span>
+            <span class="pattern-meta">&ldquo;a look into designing!&rdquo; &middot; follow along on youtube</span>
+          </a>
         </li>
-        <li class="pattern-card is-placeholder">
-          <div class="pattern-link">
-            <span class="pattern-img pattern-img-empty" aria-hidden="true">
-              <svg viewBox="0 0 64 64"><path d="M14 52 44 12"/><path d="M44 12c2-3 7-2 7 2s-4 4-6 2"/><path d="M20 46c8-2 18 2 26 8"/></svg>
-            </span>
-            <span class="pattern-status is-sample">placeholder</span>
-            <span class="pattern-name">next pattern &mdash; coming soon</span>
-            <span class="pattern-meta">on the hook now</span>
-          </div>
+        <li class="pattern-card is-wip">
+          <a class="pattern-link" href="https://www.youtube.com/shorts/v2GR7RwSEhI" rel="noopener">
+            <span class="pattern-img"><img src="assets/img/wip-wednesday.webp" width="480" height="600" loading="lazy" alt="Alexis smiling and holding up a light blue crochet top she is still working on."></span>
+            <span class="pattern-status is-wip">on the hook</span>
+            <span class="pattern-name">wip wednesday</span>
+            <span class="pattern-meta">a blue top in progress &middot; watch on youtube</span>
+          </a>
         </li>
       </ul>
       <p class="center"><a class="btn btn-ghost" href="#notify">get notified of new releases</a></p>
@@ -303,19 +300,27 @@
   <!-- ============ ABOUT ============ -->
   <section class="section about" id="about" aria-labelledby="about-title">
     <div class="container about-grid">
-      <figure class="about-photo">
-        <img src="assets/img/alexis.webp" width="720" height="720" loading="lazy" alt="Alexis, smiling in the sun, in a black strapless top.">
-      </figure>
+      <!-- Both photos are stills from her own YouTube Shorts ("it's finally fall!!"
+           and "5 years ago - now"). Every line of copy below traces to her bio,
+           her Linktree, the Avery Top page or a Short title / caption. -->
+      <div class="about-media">
+        <figure class="about-photo">
+          <img src="assets/img/alexis-fall.webp" width="720" height="900" loading="lazy" alt="Alexis outdoors on a deck among evergreen trees, wearing a white crochet top, a plaid flannel and jeans.">
+        </figure>
+        <figure class="about-then">
+          <img src="assets/img/alexis-first-piece.webp" width="480" height="600" loading="lazy" alt="Alexis smiling against a blue sky in a teal crochet bikini top, her first freehand crochet piece.">
+          <figcaption>5 years ago: my first freehand piece</figcaption>
+        </figure>
+      </div>
       <div class="about-copy">
         <p class="kicker">hi, i'm alexis</p>
         <h2 class="h2" id="about-title">designing wearables for everyday</h2>
-        <p class="lead">i'm a crochet pattern designer in the pacific northwest, and i design crochet patterns you actually <em>want</em> to wear.</p>
-        <p>that means pieces you'll reach for every day, and patterns written so you actually finish them: clear steps, photo references throughout, and made-to-measure tips so the fit is yours. the avery top is tech edited and pattern tested, and written in sizes XS&ndash;5X.</p>
-        <!-- PLACEHOLDER: Alexis's own story. Everything above is from her bio and pattern page. -->
-        <div class="placeholder-note">
-          <span class="sample-tag">placeholder</span>
-          <p>alexis's story goes here, in her words: how she learned to crochet, when she started designing, and what she's working on next.</p>
-        </div>
+        <p class="lead">i'm a crochet pattern designer in the pacific northwest, designing crochet patterns you actually <em>want</em> to wear.</p>
+        <p>five years ago my first freehand piece was a teal crochet top. now i design the patterns, and i film the process as i go: wip wednesdays, a look into designing, and plenty of coffee-shop work sessions with my tote that says <em>i brought my crochet (just in case)</em>.</p>
+        <blockquote class="about-quote">
+          <p>wear your crochet. you didn&rsquo;t spend hours and hours on it for it to live in your closet!</p>
+        </blockquote>
+        <p>that's the idea behind the avery top: simple to make, easy to wear, and designed to actually get finished, with photo references throughout and made-to-measure tips so the fit is yours. it's tech edited and pattern tested, in sizes XS&ndash;5X.</p>
         <ul class="about-links">
           <li><a href="https://www.instagram.com/by.alexisjan" rel="noopener">instagram</a></li>
           <li><a href="https://www.tiktok.com/@by.alexisjan" rel="noopener">tiktok</a></li>
@@ -325,14 +330,17 @@
     </div>
   </section>
 
-  <!-- ============ ON MY HOOK ============ -->
-  <section class="section hook" id="on-my-hook" aria-labelledby="hook-title">
+  <!-- ============ WATCH ALONG ============ -->
+  <!-- Stills from her own YouTube Shorts, linked out (the concepts CSP allows no
+       embeds). Titles are hers, from the channel feed as of 2026-12-13. -->
+  <section class="section hook" id="watch-along" aria-labelledby="hook-title">
     <div class="container">
       <div class="section-head hook-head">
         <div>
           <p class="kicker">follow along</p>
-          <h2 class="h2" id="hook-title">on my hook</h2>
-          <p class="lead">works in progress, new yarn, and a lot of lattes.</p>
+          <h2 class="h2" id="hook-title">watch along</h2>
+          <p class="lead">wips, coffee-shop work sessions and a look into designing, mostly in shorts.</p>
+          <p class="follow-count">1.3k on instagram &middot; 785 on tiktok</p>
         </div>
         <ul class="social-row">
           <li><a class="social-btn" href="https://www.instagram.com/by.alexisjan" rel="noopener">
@@ -346,13 +354,49 @@
             youtube</a></li>
         </ul>
       </div>
-      <ul class="hook-strip">
-        <li><a href="https://www.instagram.com/by.alexisjan" rel="noopener"><img src="assets/img/hook-wip.webp" width="361" height="640" loading="lazy" alt="Periwinkle yarn and a yellow hook on a half-finished piece of crochet, on a wooden table."></a></li>
-        <li><a href="https://www.instagram.com/by.alexisjan" rel="noopener"><img src="assets/img/hook-latte.webp" width="361" height="640" loading="lazy" alt="A latte with cinnamon on top, in a black mug."></a></li>
-        <li><a href="https://www.instagram.com/by.alexisjan" rel="noopener"><img src="assets/img/hook-yarn-bag.webp" width="361" height="640" loading="lazy" alt="A canvas tote bag full of periwinkle blue yarn and a work in progress."></a></li>
-        <li><a href="https://www.instagram.com/by.alexisjan" rel="noopener"><img src="assets/img/hook-lap.webp" width="361" height="640" loading="lazy" alt="Grey crochet in progress resting on a lap, with the hook still in it."></a></li>
-        <li><a href="https://www.instagram.com/by.alexisjan" rel="noopener"><img src="assets/img/hook-tote.webp" width="361" height="640" loading="lazy" alt="A white tote bag that reads: i brought my crochet (just in case)."></a></li>
-        <li><a href="https://www.instagram.com/by.alexisjan" rel="noopener"><img src="assets/img/hook-blue-piece.webp" width="361" height="640" loading="lazy" alt="A light blue crochet piece laid out on a bed."></a></li>
+      <ul class="video-strip">
+        <li>
+          <a class="video-card" href="https://www.youtube.com/shorts/-UaTc7bkEuY" rel="noopener">
+            <span class="video-thumb"><img src="assets/img/watch-yarn-winder.webp" width="480" height="640" loading="lazy" alt="Close-up of a hand holding a light blue crochet piece in progress."><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.6-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span></span>
+            <span class="video-title">missing my yarn winder 😭</span>
+            <span class="video-meta">youtube short</span>
+          </a>
+        </li>
+        <li>
+          <a class="video-card" href="https://www.youtube.com/shorts/gcvKQV0rjTk" rel="noopener">
+            <span class="video-thumb"><img src="assets/img/watch-evening.webp" width="480" height="640" loading="lazy" alt="Alexis crocheting in bed in a cozy sweater, with a blue work in progress; caption reads evening of my dreams."><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.6-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span></span>
+            <span class="video-title">look forward to this all day</span>
+            <span class="video-meta">youtube short</span>
+          </a>
+        </li>
+        <li>
+          <a class="video-card" href="https://www.youtube.com/shorts/jauIU3GXhaA" rel="noopener">
+            <span class="video-thumb"><img src="assets/img/watch-coffee-shop.webp" width="480" height="640" loading="lazy" alt="Alexis sitting on her bed packing her crochet into a canvas tote."><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.6-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span></span>
+            <span class="video-title">head to a coffee shop to get some work done! 🥰</span>
+            <span class="video-meta">youtube short</span>
+          </a>
+        </li>
+        <li>
+          <a class="video-card" href="https://www.youtube.com/shorts/7Ek-eLPXYYU" rel="noopener">
+            <span class="video-thumb"><img src="assets/img/watch-best-season.webp" width="480" height="640" loading="lazy" alt="Alexis sipping from a mug in a coffee shop, wearing a crocheted sweater."><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.6-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span></span>
+            <span class="video-title">the best season 🥰</span>
+            <span class="video-meta">youtube short</span>
+          </a>
+        </li>
+        <li>
+          <a class="video-card" href="https://www.youtube.com/shorts/4KYosAQrH3c" rel="noopener">
+            <span class="video-thumb"><img src="assets/img/watch-wear-your-crochet.webp" width="480" height="640" loading="lazy" alt="Alexis smiling close to the camera; caption reads wear your crochet."><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.6-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span></span>
+            <span class="video-title">you didn’t spend hours and hours on it for it to live in your closet!</span>
+            <span class="video-meta">youtube short</span>
+          </a>
+        </li>
+        <li>
+          <a class="video-card" href="https://www.youtube.com/shorts/Qxs2Sji8zmo" rel="noopener">
+            <span class="video-thumb"><img src="assets/img/watch-chiropractor.webp" width="480" height="640" loading="lazy" alt="Alexis hunched over a red and orange crochet project on an outdoor deck."><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.6-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span></span>
+            <span class="video-title">keeping my chiropractor in business 😅</span>
+            <span class="video-meta">youtube short</span>
+          </a>
+        </li>
       </ul>
     </div>
   </section>
@@ -404,7 +448,6 @@
              js/main.js this form never claims a signup: it says so, and offers
              an email to Alexis instead. -->
         <form class="notify-form" id="notify-form" novalidate>
-          <p class="demo-tag"><span class="sample-tag">demo form</span> not connected yet</p>
           <div class="field">
             <label for="n-email">email address</label>
             <div class="field-row">
@@ -427,6 +470,7 @@
   <section class="section contact" id="contact" aria-labelledby="contact-title">
     <div class="container contact-grid">
       <div>
+        <img class="contact-avatar" src="assets/img/alexis-avatar.webp" width="192" height="192" loading="lazy" alt="Alexis, smiling in the sun.">
         <p class="kicker">say hi</p>
         <h2 class="h2" id="contact-title">questions before you buy?</h2>
         <p class="lead">send me a message. i'm happy to help you pick a size or troubleshoot as you go.</p>
@@ -495,6 +539,6 @@
   <a class="btn btn-primary btn-sm" href="https://www.ravelry.com/patterns/library/avery-top" rel="noopener">shop on ravelry</a>
 </div>
 
-<script src="js/main.js?v=20261213a"></script>
+<script src="js/main.js?v=20261214a"></script>
 </body>
 </html>

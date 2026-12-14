@@ -1,74 +1,83 @@
 # by.alexisjan — open items
 
-Pitch mockup built 2026-12-13. One page (`index.html`), served as a concept at
-`https://etceterabusiness.com/concepts/by-alexisjan/`. Everything on the page
-comes from her Instagram bio, her Linktree and the Avery Top page on Ravelry;
-anything else is marked **placeholder** on the page or listed here.
+Pitch mockup, one page (`index.html`), served as a concept at
+`https://etceterabusiness.com/concepts/by-alexisjan/`. Built 2026-12-13,
+enrichment pass 2026-12-14.
+
+**Nothing on the page is marked placeholder any more.** Every open item lives
+here only. The page shows only what we could source from her own accounts.
 
 ## Sourced and used
 - Name as presented: `by.alexisjan`. Owner: Alexis (first name only).
 - Instagram bio: "designing wearables for everyday" / "pnw pattern designer" /
-  by.alexisjan@gmail.com / "avery top pattern is out now!"
+  by.alexisjan@gmail.com / "avery top pattern is out now!". About 1.3k
+  followers (shown as "1.3k on instagram").
 - Linktree tagline: "designing crochet patterns you actually WANT to wear!"
-- Avery Top: copy, sizes (xs, s, m, l, xl, 2x, 3x, 4x, 5x), skill level, gauge,
-  hook, yarn, what's included, and the **$4.50 USD** Ravelry price (the only
-  dollar figure on the page).
+- Avery Top (Ravelry): copy, sizes xs to 5x, skill level, gauge, hook, yarn,
+  what's included, and the **$4.50 USD** price, the only dollar figure on the page.
 - Partner links and code from Linktree (Hooks & Needles 20%, Thanks, I Made It
   Co. 10% with BYALEXIS10), labelled as partner / affiliate links.
-- Socials: Instagram, TikTok, YouTube. Shops: Ravelry store, Etsy shop.
+- YouTube channel (public RSS feed, `assets/source/youtube/feed.xml`): Short
+  titles and thumbnails. The "watch along" strip links six Shorts; the about
+  section uses two stills ("it's finally fall!!" and "5 years ago - now").
+  About copy draws on the titles "5 years ago - now", "a look into designing!",
+  "wip wednesday!", "head to a coffee shop to get some work done!", the
+  burnt-in caption "wear your crochet" and the title "you didn't spend hours
+  and hours on it for it to live in your closet!".
+- TikTok as of 2026-12-13: 785 followers (shown as "785 on tiktok").
 
 ## Needs Alexis
-- [ ] **Logo.** None found. The header and footer use a text wordmark
-      (`by.alexisjan` in Fraunces). The favicon is a drawn periwinkle yarn
-      ball, also a stand-in.
-- [ ] **Brand / legal name and surname.** Is "by.alexisjan" the name she wants
-      on the site? Is "jan" part of her name? No surname is used anywhere and
-      none should be until she says so.
-- [ ] **Etsy listings and prices.** Etsy blocked our fetch, so the page only
-      links to the shop. Need what's listed there and whether Etsy prices match
-      Ravelry.
-- [ ] **Full pattern list.** The Avery Top is the only pattern we found. The
-      "more patterns coming" shelf has two cards marked PLACEHOLDER
-      ("next pattern — coming soon"). Need names, photos, sizes, prices and
-      release dates for anything else she has or has planned.
-- [ ] **About copy.** The about section uses only her bio and pattern page; a
-      visible PLACEHOLDER box holds the spot for her own story (how she learned,
-      when she started designing, what's next).
+- [ ] **Permission for every photo and video still.** They are all hers:
+      Ravelry pattern photos, the Linktree selfie (contact avatar), and
+      the YouTube Short thumbnails (about, pattern shelf and watch-along).
+      They still need her OK before launch, and higher-res originals would be
+      better than video stills.
 - [ ] **Permission for the maker / tester photos.** The "made on every body"
-      gallery uses four maker versions from her official Ravelry pattern page
-      (sage with lace-up trim, mustard, forest green, rainbow stripe), captioned
-      "avery top, maker version" with no names. Need her OK, and ideally each
-      maker's, before this goes live; also whether she wants them credited.
-- [ ] **Photo of her own (with face) for the hero?** The hero is the Ravelry
-      front shot, cropped at the chin like the original. About uses her
-      Linktree selfie. Higher-res originals of both would help.
-- [ ] **Instagram photos.** The "on my hook" strip uses six low-res stills from
-      her Instagram (360x640). Fine small; originals would be sharper. Ask
-      before using them on a live site.
-- [ ] **Newsletter provider.** None exists. The "get notified of new releases"
-      form is labelled DEMO FORM and never claims a signup: it says nothing was
-      sent and offers an email link. To go live, pick a provider (or ETC's
-      `send.php` once deployed) and paste the URL into `NEWSLETTER_ENDPOINT` in
+      gallery uses four maker versions from her Ravelry pattern page,
+      captioned "avery top, maker version" with no names. Need her OK, ideally
+      each maker's too, and whether she wants them credited.
+- [ ] **Logo.** None found. The header and footer use a text wordmark
+      (`by.alexisjan` in Fraunces); the favicon is a drawn periwinkle yarn ball.
+- [ ] **Brand / legal name and surname.** Is "by.alexisjan" the name she wants?
+      Is "jan" part of her name? No surname is used anywhere.
+- [ ] **Etsy listings and prices.** Etsy blocks automated fetches, so the page
+      only links to the shop home. Need what's listed and whether prices match
+      Ravelry.
+- [ ] **Full pattern list and what's next.** The Avery Top is the only pattern
+      we found. The pattern shelf shows two "in the works" cards built from
+      her Shorts ("a look into designing!" with the "starting on the front
+      panels!" still, and "wip wednesday!" with the blue top in progress).
+      They name and price nothing. We do not know the blue WIP top is a
+      pattern. Swap in real names, photos, sizes and prices when she has them.
+- [ ] **About copy.** Built only from sourced lines (see above). "Five years
+      ago my first freehand piece was a teal crochet top" reads the "5 years
+      ago - now" Short; confirm the timeline, and offer her the chance to
+      write it in her own words.
+- [ ] **Newsletter provider.** None exists. The "get notified" form shows no
+      demo badge, but it still never claims a signup: on submit it says
+      nothing was sent and offers an email link and Instagram. To go live,
+      paste the provider or `send.php` URL into `NEWSLETTER_ENDPOINT` in
       `js/main.js`.
-- [ ] **Shop on-site, or link out?** The mockup links out to Ravelry and Etsy
-      (no cart). Ask whether she wants that, or PDF sales on her own site.
-- [ ] **Affiliate disclosure wording.** We assumed the Hooks & Needles link
-      and BYALEXIS10 code pay her a commission and labelled them as partner /
-      affiliate links. Confirm, and confirm both codes are still active.
+- [ ] **Follower counts.** "1.3k on instagram · 785 on tiktok" is a
+      2026-12-13 snapshot that will drift. Keep it, update it, or drop it.
+- [ ] **Shop on-site, or link out?** The mockup links out to Ravelry and Etsy.
+- [ ] **Affiliate disclosure wording.** Assumed both partner links pay her a
+      commission. Confirm, and confirm both codes still work.
 - [ ] **Domain.** Unknown. `og:url`, `og:image` and the JSON-LD `url` point at
-      the ETC concept preview and must change at launch.
-- [ ] **Contact email.** by.alexisjan@gmail.com is on the page. Does she want a
-      custom address on her own domain?
-- [ ] **Location wording.** The page says "pnw" / "the pacific northwest" only,
-      on purpose. No town.
-- [ ] **Reviews / testimonials.** None found; there is no reviews section and
-      no star rating. 36 Ravelry favorites (as of 2026-12-13) was left off.
-- [ ] **Avery Top yardage and Etsy link.** The "buy" buttons go to the Ravelry
-      listing; "also on etsy" goes to the shop home, not the listing.
+      the ETC concept preview.
+- [ ] **Contact email.** by.alexisjan@gmail.com is on the page; custom address?
+- [ ] **Location wording.** "pnw" / "the pacific northwest" only, on purpose.
+- [ ] **Reviews / testimonials.** None found; no reviews section, no ratings.
+      36 Ravelry favorites (2026-12-13) and YouTube view counts are left off.
+- [ ] **Avery Top yardage and the Etsy listing link.** "Also on etsy" goes to
+      the shop home, not the listing.
 
 ## Before launch (ETC)
-- [ ] Remove `<meta name="robots" content="noindex">` and add `robots.txt` +
+- [ ] Remove `<meta name="robots" content="noindex">`; add `robots.txt` +
       `sitemap.xml` once it is her real site.
 - [ ] Swap every `etceterabusiness.com/concepts/by-alexisjan/` URL for her domain.
-- [ ] Bump `?v=` on `css/site.css` and `js/main.js` together on every change.
+- [ ] Bump `?v=` on `css/site.css` and `js/main.js` together on every change
+      (currently `20261214a`).
+- [ ] No YouTube embeds: the concepts CSP blocks iframes from other hosts, so
+      the video cards link out. On her own domain, embeds would be possible.
 - [ ] Fonts: Fraunces (SIL Open Font License), self-hosted in `assets/fonts/`.
