@@ -29,6 +29,8 @@ document.addEventListener('DOMContentLoaded', function () {
       var dark = currentTheme() === 'dark';
       themeBtn.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
       themeBtn.setAttribute('aria-pressed', dark ? 'true' : 'false');
+      var txt = themeBtn.querySelector('.theme-label');
+      if (txt) txt.textContent = dark ? 'light' : 'dark';
     };
     label();
     themeBtn.addEventListener('click', function () {
@@ -65,6 +67,46 @@ document.addEventListener('DOMContentLoaded', function () {
         navToggle.focus();
       }
     });
+  }
+
+  /* ---- Ribbon pause ------------------------------------------------------
+     The marquee is CSS-only; this just toggles a class. Under
+     prefers-reduced-motion the CSS stops it and hides this button. */
+  var ribbon = document.querySelector('[data-ribbon]');
+  var ribbonBtn = ribbon && ribbon.querySelector('.ribbon-pause');
+  if (ribbonBtn) {
+    ribbonBtn.addEventListener('click', function () {
+      var paused = ribbon.classList.toggle('is-paused');
+      ribbonBtn.textContent = paused ? 'play' : 'pause';
+      ribbonBtn.setAttribute('aria-pressed', paused ? 'true' : 'false');
+    });
+  }
+
+  /* ---- Row counter: "a row counter for your avery" ----------------------
+     Saved per device in localStorage. Buttons are real <button>s, so Tab,
+     Enter and Space work; the number is an aria-live <output>. */
+  var rowOut = document.getElementById('row-count');
+  if (rowOut) {
+    var ROW_KEY = 'aj-avery-row';
+    var row = 0;
+    try { row = Math.max(0, parseInt(localStorage.getItem(ROW_KEY), 10) || 0); } catch (e) {}
+    var showRow = function () {
+      rowOut.textContent = row;
+      try { localStorage.setItem(ROW_KEY, String(row)); } catch (e) {}
+    };
+    showRow();
+    document.querySelectorAll('[data-row]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        row = Math.max(0, Math.min(999, row + parseInt(b.getAttribute('data-row'), 10)));
+        showRow();
+      });
+    });
+    var resetBtn = document.querySelector('[data-row-reset]');
+    if (resetBtn) {
+      resetBtn.addEventListener('click', function () {
+        if (row === 0 || window.confirm('Reset the row counter to 0?')) { row = 0; showRow(); }
+      });
+    }
   }
 
   /* ---- Footer year ------------------------------------------------------ */

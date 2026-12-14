@@ -2,7 +2,8 @@
 
 Pitch mockup, one page (`index.html`), served as a concept at
 `https://etceterabusiness.com/concepts/by-alexisjan/`. Built 2026-12-13,
-enrichment pass 2026-12-14.
+enrichment pass and full visual redesign ("the working pattern notebook")
+2026-12-14.
 
 **Nothing on the page is marked placeholder any more.** Every open item lives
 here only. The page shows only what we could source from her own accounts.
@@ -37,7 +38,14 @@ here only. The page shows only what we could source from her own accounts.
       captioned "avery top, maker version" with no names. Need her OK, ideally
       each maker's too, and whether she wants them credited.
 - [ ] **Logo.** None found. The header and footer use a text wordmark
-      (`by.alexisjan` in Fraunces); the favicon is a drawn periwinkle yarn ball.
+      (`by.alexisjan` in Young Serif). The favicon is a crochet chart
+      "magic ring" with a single-crochet X, drawn for the site.
+- [ ] **Her handwriting.** The margin notes ("avery top pattern is out now!",
+      "you get to choose how deep the v-neck is!", "wip wednesday!", "just in
+      case!") are her own words from her bio, listing and Shorts, set in a
+      styled font (Shantell Sans at INFM 100 / BNCE 60). They do not claim to
+      be her handwriting. A scanned sample of her real handwriting could
+      replace them.
 - [ ] **Brand / legal name and surname.** Is "by.alexisjan" the name she wants?
       Is "jan" part of her name? No surname is used anywhere.
 - [ ] **Etsy listings and prices.** Etsy blocks automated fetches, so the page
@@ -58,6 +66,10 @@ here only. The page shows only what we could source from her own accounts.
       nothing was sent and offers an email link and Instagram. To go live,
       paste the provider or `send.php` URL into `NEWSLETTER_ENDPOINT` in
       `js/main.js`.
+- [ ] **Row counter.** "a row counter for your avery" is a small tool we
+      added (saved per device). Confirm she is happy for it to carry the
+      pattern's name. We did not build a size finder: we don't have her size
+      chart.
 - [ ] **Follower counts.** "1.3k on instagram · 785 on tiktok" is a
       2026-12-13 snapshot that will drift. Keep it, update it, or drop it.
 - [ ] **Shop on-site, or link out?** The mockup links out to Ravelry and Etsy.
@@ -80,4 +92,13 @@ here only. The page shows only what we could source from her own accounts.
       (currently `20261214a`).
 - [ ] No YouTube embeds: the concepts CSP blocks iframes from other hosts, so
       the video cards link out. On her own domain, embeds would be possible.
-- [ ] Fonts: Fraunces (SIL Open Font License), self-hosted in `assets/fonts/`.
+- [ ] **Fonts, all SIL Open Font License 1.1**, self-hosted from Google Fonts
+      in `assets/fonts/`, subset to Basic Latin plus the punctuation the page
+      uses (about 166 KB total):
+      - Young Serif (display)
+      - Shantell Sans, two files: body (wght 400-700, INFM 0, BNCE 0) and
+        margin notes (wght 500, INFM 100, BNCE 60)
+      - Martian Mono (specs, labels, dates)
+      Re-subset if new copy needs characters outside that set.
+- [ ] Ornaments are crochet chart symbols drawn for this site (sprite at the
+      top of `index.html`); no third-party chart artwork is used.
